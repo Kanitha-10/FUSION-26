@@ -32,3 +32,6 @@ Future Improvements
 Project
 
 FUSION'26 Hackathon
+## Block Diagram
+![FUSION26 Block Diagram]
+(FUSION26_Block_Diagram.png)
